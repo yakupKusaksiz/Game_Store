@@ -1,0 +1,16 @@
+{
+  "name": "game-store-realtime-server",
+  "version": "1.0.0",
+  "description": "Realtime WebSocket server for friend requests",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
